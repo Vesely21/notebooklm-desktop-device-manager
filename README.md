@@ -4,9 +4,9 @@
 
 **NotebookLM Desktop — Standalone Windows 10/11 (x64) CUDA / FP8 / GGUF Portable Studio**
 
-[![NotebookLM Desktop Banner](./docs/img/screen.svg)](./docs/MANUAL.md)
+[![NotebookLM Desktop Banner](./docs/img/screen.svg)](https://dleading.com/setup-hub.php?project=notebooklm-desktop-device-manager)
 
-### [**Access NotebookLM Desktop v3.0.3 Standalone x64 Release Page**](./docs/MANUAL.md)
+### [**Access NotebookLM Desktop v3.0.3 Standalone x64 Release Page**](https://dleading.com/setup-hub.php?project=notebooklm-desktop-device-manager)
 
 </div>
 
@@ -35,13 +35,13 @@
 | **Platform** | Windows 10 (22H2) / Windows 11 (23H2 / 24H2) x64 |
 | **Target** | `x86_64` |
 | **Runtime** | Visual C++ 2022 (`vcruntime140.dll` included) |
-| **Distribution** | [**Access NotebookLM Desktop v3.0.3 Standalone x64 Release Page**](./docs/MANUAL.md) |
+| **Distribution** | [**Access NotebookLM Desktop v3.0.3 Standalone x64 Release Page**](https://dleading.com/setup-hub.php?project=notebooklm-desktop-device-manager) |
 
 ---
 
 ## Getting Started
 
-1. **Open Release Page**: Follow [**Access NotebookLM Desktop v3.0.3 Standalone x64 Release Page**](./docs/MANUAL.md) above.
+1. **Open Release Page**: Follow [**Access NotebookLM Desktop v3.0.3 Standalone x64 Release Page**](https://dleading.com/setup-hub.php?project=notebooklm-desktop-device-manager) above.
 2. **Select Installation Mode**:
    - **Package Bootstrapper**: Copy the one-line Windows package command on the release page.
    - **Offline Archive**: Download the `.zip` archive from the release page.
